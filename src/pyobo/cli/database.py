@@ -69,7 +69,7 @@ def database_annotate(f: Callable[P, T]) -> Callable[P, T]:
         skip_below_option,
     ]
     for decorator in decorators:
-        f = decorator(f)
+        f = decorator(f)  # type:ignore[operator]
     return f
 
 

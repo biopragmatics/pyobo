@@ -58,7 +58,7 @@ def lookup_annotate(f: Callable[P, T]) -> Callable[P, T]:
             show_default=True,
         ),
     ]:
-        f = decorator(f)
+        f = decorator(f)  # type:ignore[operator]
 
     if param.annotation is None or param.annotation in {
         "Unpack[GetOntologyKwargs]",
