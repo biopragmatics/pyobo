@@ -84,8 +84,8 @@ dependencies = [
     "drugbank-downloader",
     "chembl-downloader",
     "umls-downloader>=0.1.4",
-    "clinicaltrials-downloader>=0.0.2",
-    "nih-reporter-downloader>=0.0.1",
+    "clinicaltrials-downloader>=0.0.3",
+    "nih-reporter-downloader>=0.0.2",
     "ror-downloader>=0.1.0",
     #
     "typing-extensions",
